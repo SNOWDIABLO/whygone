@@ -27,7 +27,7 @@ Fixing only some of them is not enough: each one blocks it.
 Checked by re-running: without the above, the item is in the result.
 ```
 
-(Full code: [examples/shop_search.py](examples/shop_search.py).)
+(Full code: [examples/shop_search.py](https://github.com/SNOWDIABLO/whygone/blob/main/examples/shop_search.py).)
 
 - Nothing to add to your code: no decorator, no logging.
 - **All** the causes at once, not only the first one.
@@ -37,10 +37,8 @@ Checked by re-running: without the above, the item is in the result.
 
 ## Install
 
-Not on PyPI yet. From a copy of this repository:
-
 ```
-pip install .
+pip install whygone
 ```
 
 ## Use
@@ -137,8 +135,8 @@ The question is not new, and neither are the principles:
 `whygone` brings them together for ordinary Python functions. In a search of PyPI, GitHub and the
 web in December 2026, we found no other library doing so.
 
-How it works: [docs/internals.md](docs/internals.md). Settings: [docs/configuration.md](docs/configuration.md).
+How it works: [docs/internals.md](https://github.com/SNOWDIABLO/whygone/blob/main/docs/internals.md). Settings: [docs/configuration.md](https://github.com/SNOWDIABLO/whygone/blob/main/docs/configuration.md).
 
 ## License
 
-AGPL-3.0-or-later, by SnowDiablo.
+MIT, by SnowDiablo.
